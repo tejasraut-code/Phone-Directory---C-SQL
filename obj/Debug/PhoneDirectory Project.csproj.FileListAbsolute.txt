@@ -1,0 +1,8 @@
+C:\Users\Tejas Raut\OneDrive\Desktop\SEED\.Netcore ( C# ) by anuradha maam\PhoneDirectory Project\PhoneDirectory Project\bin\Debug\PhoneDirectory Project.exe.config
+C:\Users\Tejas Raut\OneDrive\Desktop\SEED\.Netcore ( C# ) by anuradha maam\PhoneDirectory Project\PhoneDirectory Project\bin\Debug\PhoneDirectory Project.exe
+C:\Users\Tejas Raut\OneDrive\Desktop\SEED\.Netcore ( C# ) by anuradha maam\PhoneDirectory Project\PhoneDirectory Project\bin\Debug\PhoneDirectory Project.pdb
+C:\Users\Tejas Raut\OneDrive\Desktop\SEED\.Netcore ( C# ) by anuradha maam\PhoneDirectory Project\PhoneDirectory Project\obj\Debug\PhoneDirectory Project.csproj.AssemblyReference.cache
+C:\Users\Tejas Raut\OneDrive\Desktop\SEED\.Netcore ( C# ) by anuradha maam\PhoneDirectory Project\PhoneDirectory Project\obj\Debug\PhoneDirectory Project.csproj.CoreCompileInputs.cache
+C:\Users\Tejas Raut\OneDrive\Desktop\SEED\.Netcore ( C# ) by anuradha maam\PhoneDirectory Project\PhoneDirectory Project\obj\Debug\PhoneDirectory Project.exe
+C:\Users\Tejas Raut\OneDrive\Desktop\SEED\.Netcore ( C# ) by anuradha maam\PhoneDirectory Project\PhoneDirectory Project\obj\Debug\PhoneDirectory Project.pdb
+C:\Users\Tejas Raut\OneDrive\Desktop\SEED\.Netcore ( C# ) by anuradha maam\PhoneDirectory Project\PhoneDirectory Project\obj\Debug\PhoneDirectory Project.exe.config

@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="PhoneDirectoryModelStoreContainer" CdmEntityContainer="PhoneDirectoryEntities">
+    <EntitySetMapping Name="Directories">
+      <EntityTypeMapping TypeName="PhoneDirectoryModel.Directory">
+        <MappingFragment StoreEntitySet="Directory">
+          <ScalarProperty Name="Ph_id" ColumnName="Ph_id" />
+          <ScalarProperty Name="Ph_name" ColumnName="Ph_name" />
+          <ScalarProperty Name="Ph_No" ColumnName="Ph_No" />
+          <ScalarProperty Name="Email" ColumnName="Email" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
