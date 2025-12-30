@@ -38,7 +38,7 @@ It allows users to store, update, search, and manage contact details through a c
 
 ## 🔗 **GitHub**
 
-github.com/tejasraut-code/Phone-Directory---C-SQL
+github.com/tejasraut-code/Phone-Directory-Csharp-SQL
 
 ---
 
